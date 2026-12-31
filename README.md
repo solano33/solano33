@@ -1,45 +1,22 @@
-<h1 align="center">Hi 👋, I'm solano</h1>
-<h3 align="center">A passionate backend developer from China</h3>
+<img src="./terminal.svg" width="100%" alt="solano · Backend Engineer · Java / Kotlin / TypeScript">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=solano33&label=Profile%20views&color=0e75b6&style=flat" alt="solano33" /> </p>
+我写 Java 后端，喜欢把重复的操作变成快捷键，把读过的源码拆成小实验。
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=solano33" alt="solano33" /></a> </p>
+### 开发工具
 
-- 🔭 I’m currently working on **xiaomi**
+<a href="https://github.com/solano33/idea-quicklink-finder"><img align="left" width="46" src="./jump.svg" alt=""></a>**[QuickLink Finder](https://github.com/solano33/idea-quicklink-finder)**&ensp;`Kotlin`<br>
+给方法或代码行取个短名，在 IntelliJ IDEA 里一键跳转。
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+<a href="https://github.com/solano33/timestamp-converter"><img align="left" width="46" src="./time.svg" alt=""></a>**[Timestamp Converter](https://github.com/solano33/timestamp-converter)**&ensp;`TS`<br>
+在 Raycast 里互转时间戳和日期，支持 14 个时区。
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.elastic.co" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+### Java 源码与实验
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=solano33&show_icons=true&locale=en&layout=compact" alt="solano33" /></p>
+<a href="https://github.com/solano33/mini-mybatis"><img align="left" width="46" src="./data.svg" alt=""></a>**[Mini MyBatis](https://github.com/solano33/mini-mybatis)**&ensp;`JDBC`<br>
+用动态代理串起 [SQL 参数解析](https://github.com/solano33/mini-mybatis/blob/master/src/main/java/com/solano/mybatis/parse/GenericTokenParser.java)、查询和结果映射。
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=solano33&show_icons=true&locale=en" alt="solano33" /></p>
+<a href="https://github.com/solano33/easy-arthas"><img align="left" width="46" src="./heap.svg" alt=""></a>**[Easy Arthas](https://github.com/solano33/easy-arthas)**&ensp;`Java Agent`<br>
+连接运行中的 JVM，查看[堆、非堆和直接内存用量](https://github.com/solano33/easy-arthas/blob/master/src/main/java/com/solano/arthas/command/MemoryCommand.java)。
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=solano33&" alt="solano33" /></p>
-
-
-## Hi there 👋
-
-![](https://github-readme-stats.vercel.app/api?username=solano33&show_icons=true&theme=transparent&show_icons=true&include_all_commits=true&count_private=true)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=solano33&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
-
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=solano33&repo=github-readme-stats)](https://github.com/anuraghazra/github-readme-stats)
-
-<!--
-**solano33/solano33** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://github.com/solano33/my-jdk-source-code"><img align="left" width="46" src="./pool.svg" alt=""></a>**[ThreadPoolExecutor](https://github.com/solano33/my-jdk-source-code)**&ensp;`JDK`<br>
+从 [execute()](https://github.com/solano33/my-jdk-source-code/blob/master/src/main/java/com/wusu/wu/jdk/threadpool/ThreadPoolExecutor4SourceCode.java#L872-L904) 看新任务何时入队，何时触发拒绝策略。
