@@ -4,13 +4,15 @@
 
 ### AI 实验
 
-<a href="https://github.com/solano33/recall-gpt"><img align="left" width="46" src="./recall.svg" alt=""></a>**[Recall GPT](https://github.com/solano33/recall-gpt)**&ensp;`NumPy`<br>
+**[▶ 打开 AI 交互实验手册 ↗](https://solano33.github.io/ai-labs/)** &ensp; 无需安装，直接在浏览器里动手试。
+
+<a href="https://github.com/solano33/recall-gpt"><img align="left" width="46" src="./recall.svg" alt=""></a>**[Recall GPT](https://github.com/solano33/recall-gpt)**&ensp;`NumPy`&ensp;[运行模型 ↗](https://solano33.github.io/ai-labs/#recall-gpt)<br>
 手写 Transformer，用[消融实验](https://github.com/solano33/recall-gpt/blob/master/ablation.csv)分析键值回忆。
 
-<a href="https://github.com/solano33/paged-kv-java"><img align="left" width="46" src="./pages.svg" alt=""></a>**[Paged KV Java](https://github.com/solano33/paged-kv-java)**&ensp;`Java`<br>
+<a href="https://github.com/solano33/paged-kv-java"><img align="left" width="46" src="./pages.svg" alt=""></a>**[Paged KV Java](https://github.com/solano33/paged-kv-java)**&ensp;`Java`&ensp;[调整分页 ↗](https://solano33.github.io/ai-labs/#paged-kv-java)<br>
 分页 KV 缓存，用 [30 组实验](https://github.com/solano33/paged-kv-java/blob/master/results.csv)对比共享收益和尾页浪费。
 
-<a href="https://github.com/solano33/runbook-rag"><img align="left" width="46" src="./search.svg" alt=""></a>**[Runbook RAG](https://github.com/solano33/runbook-rag)**&ensp;`Ollama`<br>
+<a href="https://github.com/solano33/runbook-rag"><img align="left" width="46" src="./search.svg" alt=""></a>**[Runbook RAG](https://github.com/solano33/runbook-rag)**&ensp;`Ollama`&ensp;[体验检索 ↗](https://solano33.github.io/ai-labs/#runbook-rag)<br>
 用 [40 道中文排障题](https://github.com/solano33/runbook-rag/blob/master/questions.tsv)对比关键词、向量和混合检索。
 
 ### 开发工具
