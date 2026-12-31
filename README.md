@@ -2,6 +2,12 @@
 
 我写 Java 后端，正在研究 AI 系统。这里记录从训练、推理、检索到落地应用的实验。
 
+### 知问 · AI 技术答疑
+
+**[▶ 在线提问 ↗](https://solano33.github.io/ai-labs/ask/)** &ensp; [完整源码](https://github.com/solano33/ai-labs/tree/master/projects/agent-qa-lab) &ensp; `Spring AI` · `LangChain` · `Ollama`
+
+试着问「RAG 是什么」，再追问「那它需要重新训练吗」。展开答案就能核对原文，也可以带上自己的文本试一试。
+
 ### 从后端到大模型
 
 **[▶ 进入 11 课交互课程](https://solano33.github.io/ai-labs/learn.html)** &ensp; 6 个项目，从一行日志学到两个本地 AI 应用。
