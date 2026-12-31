@@ -1,6 +1,17 @@
-<img src="./terminal.svg" width="100%" alt="solano · Backend Engineer · Java / Kotlin / TypeScript">
+<img src="./terminal.svg" width="100%" alt="solano · Backend &amp; AI Systems · Java / Python / Kotlin">
 
-我写 Java 后端，喜欢把重复的操作变成快捷键，把读过的源码拆成小实验。
+我写 Java 后端，正在研究 AI 系统。这里记录能在笔记本上复跑的训练、推理和检索实验。
+
+### AI 实验
+
+<a href="https://github.com/solano33/recall-gpt"><img align="left" width="46" src="./recall.svg" alt=""></a>**[Recall GPT](https://github.com/solano33/recall-gpt)**&ensp;`NumPy`<br>
+手写 Transformer，用[消融实验](https://github.com/solano33/recall-gpt/blob/master/ablation.csv)分析键值回忆。
+
+<a href="https://github.com/solano33/paged-kv-java"><img align="left" width="46" src="./pages.svg" alt=""></a>**[Paged KV Java](https://github.com/solano33/paged-kv-java)**&ensp;`Java`<br>
+分页 KV 缓存，用 [30 组实验](https://github.com/solano33/paged-kv-java/blob/master/results.csv)对比共享收益和尾页浪费。
+
+<a href="https://github.com/solano33/runbook-rag"><img align="left" width="46" src="./search.svg" alt=""></a>**[Runbook RAG](https://github.com/solano33/runbook-rag)**&ensp;`Ollama`<br>
+用 [40 道中文排障题](https://github.com/solano33/runbook-rag/blob/master/questions.tsv)对比关键词、向量和混合检索。
 
 ### 开发工具
 
@@ -20,3 +31,5 @@
 
 <a href="https://github.com/solano33/my-jdk-source-code"><img align="left" width="46" src="./pool.svg" alt=""></a>**[ThreadPoolExecutor](https://github.com/solano33/my-jdk-source-code)**&ensp;`JDK`<br>
 从 [execute()](https://github.com/solano33/my-jdk-source-code/blob/master/src/main/java/com/wusu/wu/jdk/threadpool/ThreadPoolExecutor4SourceCode.java#L872-L904) 看新任务何时入队，何时触发拒绝策略。
+
+**源码阅读** &ensp; [Spring 依赖注入](https://github.com/solano33/my-spring-reading/tree/master/spring-annotation/spring-annotation-autowired) &ensp; · &ensp; [MyBatis Mapper 代理](https://github.com/solano33/my-mybatis/blob/master/src/main/java/org/apache/ibatis/binding/MapperProxy.java)
