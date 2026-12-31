@@ -1,6 +1,16 @@
 <img src="./terminal.svg" width="100%" alt="solano · Backend &amp; AI Systems · Java / Python / Kotlin">
 
-我写 Java 后端，正在研究 AI 系统。这里记录能在笔记本上复跑的训练、推理和检索实验。
+我写 Java 后端，正在研究 AI 系统。这里记录从训练、推理、检索到落地应用的实验。
+
+### 从后端到大模型
+
+**[▶ 进入 11 课交互课程](https://solano33.github.io/ai-labs/learn.html)** &ensp; 6 个项目，从一行日志学到两个本地 AI 应用。
+
+| 项目 | 动手做什么 | 体验 |
+|---|---|---|
+| [Tiny Token Lab](https://github.com/solano33/ai-labs/tree/master/projects/tiny-token-lab) | 从中文分词开始，训练下一个 token 预测模型 | [分词与采样](https://solano33.github.io/ai-labs/learn.html#tokens) |
+| [值班初诊台](https://github.com/solano33/ai-labs/tree/master/projects/spring-ai-triage) | 用 Spring AI 从日志定位证据，检查模型引用 | [实测回放](https://solano33.github.io/ai-labs/triage.html) |
+| [需求验收工作台](https://github.com/solano33/ai-labs/tree/master/projects/langchain-spec-lab) | 用 LangChain 生成验收用例，核对规则覆盖 | [实测回放](https://solano33.github.io/ai-labs/spec.html) |
 
 ### AI 实验
 
